@@ -1,0 +1,10 @@
+2026-06-05T20:21:51.201+07:00  INFO 48868 --- [patient-logging] [main] c.s.p.PatientLoggingApplication          : Starting PatientLoggingApplication using Java 22.0.2 with PID 48868 (C:\Users\MH\Downloads\JAVA_RIKKEI\SS11\patient-logging\target\classes started by MH in C:\Users\MH\Downloads\JAVA_RIKKEI\SS11)
+2026-06-05T20:21:51.203+07:00  INFO 48868 --- [patient-logging] [main] c.s.p.PatientLoggingApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-05T20:21:51.684+07:00  INFO 48868 --- [patient-logging] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-06-05T20:21:51.693+07:00  INFO 48868 --- [patient-logging] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-05T20:21:51.694+07:00  INFO 48868 --- [patient-logging] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-05T20:21:51.723+07:00  INFO 48868 --- [patient-logging] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 492 ms
+2026-06-05T20:21:51.947+07:00  INFO 48868 --- [patient-logging] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-06-05T20:21:51.951+07:00  INFO 48868 --- [patient-logging] [main] c.s.p.PatientLoggingApplication          : Started PatientLoggingApplication in 1.105 seconds (process running for 1.365)
+2026-06-05T20:23:53.569+07:00  INFO 48868 --- [patient-logging] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-05T20:23:53.584+07:00  INFO 48868 --- [patient-logging] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
